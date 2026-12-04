@@ -117,7 +117,7 @@ export function buildTransformer(host: HTMLElement): (p: number) => void {
   svg.setAttribute('class', 'tx');
   svg.setAttribute('viewBox', `${VIEW.x} ${VIEW.y} ${VIEW.w} ${VIEW.h}`);
   svg.setAttribute('role', 'img');
-  svg.setAttribute('aria-label', 'Patentzeichnung eines Leistungstransformators von Siemens Energy');
+  svg.setAttribute('aria-label', 'Patentzeichnung eines Leistungstransformators von Omterra');
   const all = document.createElementNS(ns, 'g');
   svg.appendChild(all);
   const els = ORDER.map((name) => {
