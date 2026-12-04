@@ -523,6 +523,20 @@ body {
   line-height: 1;
 }
 
+.chapter__org {
+  margin: -0.1rem 0 1.1rem;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-stretch: 112%;
+  font-size: clamp(20px, 1.6vw, 30px);
+  line-height: 1.15;
+}
+
+.chapter__org b {
+  color: var(--copper);
+  font-weight: 700;
+}
+
 .chapter__body {
   margin: 0;
   color: var(--muted);
@@ -910,6 +924,11 @@ html.is-portrait .stage__scrim {
   html.stage-on .chapter__title {
     margin-bottom: 0.6rem;
     font-size: clamp(24px, 7.5vh, 62px);
+  }
+
+  html.stage-on .chapter__org {
+    margin-bottom: 0.6rem;
+    font-size: clamp(16px, 4vh, 30px);
   }
 
   html.stage-on .chapter__body,
